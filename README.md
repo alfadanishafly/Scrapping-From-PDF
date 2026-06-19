@@ -239,4 +239,5 @@ results = scrape_biodiversity('./data', './output', ['2022'])
 
 ## Contact
 
-[Add contact information here]
+[alfadanishafly@gmail.com]
+    
